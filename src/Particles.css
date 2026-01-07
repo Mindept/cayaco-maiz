@@ -1,0 +1,6 @@
+/* src/components/Particles.css */
+.particles-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
